@@ -1,0 +1,20 @@
+ai-model-advisor/
+├── .github/
+│   └── workflows/          # (Opcional) CI/CD para despliegue
+├── public/
+│   └── models.json         # Nuestra "base de datos" de modelos
+├── scripts/
+│   └── fetch-models.js     # Script Node.js para generar models.json desde la API
+├── src/
+│   ├── components/
+│   │   ├── ui/             # Componentes de Shadcn
+│   │   ├── RecommendationForm.jsx
+│   │   └── ModelCard.jsx
+│   ├── lib/
+│   │   ├── recommendation-engine.js # Lógica de puntuación
+│   │   └── utils.js
+│   ├── App.jsx
+│   └── main.jsx
+├── package.json
+├── vite.config.js
+└── README.md
