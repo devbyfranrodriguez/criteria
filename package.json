@@ -1,0 +1,30 @@
+{
+  "name": "criteria",
+  "version": "0.1.0",
+  "description": "Aplicación web progresiva que ayuda a elegir el modelo de IA más adecuado según tarea, coste y nivel técnico.",
+  "type": "module",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "fetch-models": "node scripts/fetch-models.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devbyfranrodriguez/criteria.git"
+  },
+  "keywords": [
+    "ai",
+    "models",
+    "pwa",
+    "react",
+    "recommendation"
+  ],
+  "author": "Fran Rodríguez",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/devbyfranrodriguez/criteria/issues"
+  },
+  "homepage": "https://github.com/devbyfranrodriguez/criteria#readme"
+}

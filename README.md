@@ -87,7 +87,7 @@ Cada objeto del array representa un modelo. Los campos se basan en la respuesta 
 ]
 ```
 
-## 📚 Documentación
+- ## 📚 Documentación
 
-- [Documentación técnica](./docs/DOCUMENTACION-TECNICA.md)
-- [Backlog del proyecto](./BACKLOG.md)
+  - [Documentación técnica](./docs/DOCUMENTACION-TECNICA.md)
+  - [Backlog del proyecto](./BACKLOG.md)
