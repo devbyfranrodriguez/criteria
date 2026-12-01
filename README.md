@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="public/logo.svg" alt="Logo de CriterIA" width="120" />
+  <img src="public/logo.png" alt="Logo de CriterIA" width="120" />
   <h1>CriterIA</h1>
   <p><strong>Encuentra el modelo de IA adecuado para tu tarea, tu presupuesto y tu nivel.</strong></p>
   
