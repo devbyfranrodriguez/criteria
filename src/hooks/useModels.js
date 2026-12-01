@@ -7,7 +7,7 @@ export function useModels() {
 
   useEffect(() => {
     const base = import.meta.env.BASE_URL
-    fetch('${base}models.json')
+    fetch(`${import.meta.env.BASE_URL}models.json`)
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`)
         return res.json()
