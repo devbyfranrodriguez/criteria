@@ -15,12 +15,16 @@ function App() {
 
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col">
+      {/* Cabecera */}
       <header className="border-b">
-        <div className="max-w-5xl mx-auto px-4 py-4">
-          <h1 className="text-2xl font-bold tracking-tight">CriterIA</h1>
-          <p className="text-sm text-muted-foreground">
-            Encuentra el modelo de IA adecuado para tu tarea, tu presupuesto y tu nivel.
-          </p>
+        <div className="max-w-5xl mx-auto px-4 py-4 flex items-center gap-3">
+          <img src={`${import.meta.env.BASE_URL}logo.png`} alt="Logo de CriterIA" className="h-10 w-auto" />
+          <div>
+            <h1 className="text-2xl font-bold tracking-tight">CriterIA</h1>
+            <p className="text-sm text-muted-foreground">
+              Encuentra el modelo de IA adecuado para tu tarea, tu presupuesto y tu nivel.
+            </p>
+          </div>
         </div>
       </header>
 
