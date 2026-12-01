@@ -14,7 +14,7 @@
 
 El problema es la **parálisis por análisis**: la abrumadora cantidad de modelos (nombres, precios y capacidades cambiantes) hace que quien no tiene un presupuesto elevado no sepa por dónde empezar. CriterIA guía al usuario con una interfaz clara para devolver una recomendación razonada y accionable.
 
-![Captura de pantalla de CriterIA](docs/captura-criterio.png)
+![Captura de pantalla de CriterIA](docs/captura-criteria.png)
 
 ---
 
